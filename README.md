@@ -2,7 +2,9 @@
 
 A simulated Mirte robot that drives through a cone track on its own, avoids obstacles and stops for pedestrians. ROS2 Humble, C++. Individual project, TU Delft.
 
-<img src="images/cone_detection.png" alt="The robot and the cones it detects, shown as green boxes in RViz" width="650">
+<img src="images/robot_lap.gif" alt="The robot drives a lap between the cones and stops for a person" width="800">
+
+*One lap of my 2026 version of the same task, at 3x speed. Left: what the robot sees, with the detected cones in green. Top right: the simulation. Bottom right: its camera, with the person in a red box.*
 
 ## How it works
 
